@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/arhc/response.schema.json",
+  "title": "ARHC Response",
+  "type": "object",
+  "required": ["schema", "response_id", "request_id", "task_id", "decision", "created_at"],
+  "properties": {
+    "schema": { "const": "arhc/response/0.1" },
+    "response_id": { "type": "string" },
+    "request_id": { "type": "string" },
+    "task_id": { "type": "string" },
+    "handoff_id": { "type": "string" },
+    "human": { "type": "string" },
+    "decision": { "enum": ["approve", "deny", "revise", "choose", "defer", "cancel"] },
+    "selected_option": { "type": "string" },
+    "selected_options": { "type": "array", "items": { "type": "string" } },
+    "comment": { "type": "string" },
+    "created_at": { "type": "string" }
+  },
+  "additionalProperties": true
+}

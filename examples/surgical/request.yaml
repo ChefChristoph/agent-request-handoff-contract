@@ -1,0 +1,25 @@
+schema: arhc/request/0.1
+request_id: req-surgical-001
+task_id: task-surgical-001
+handoff_id: handoff-surgical-001
+agent: surgical-agent
+request_type: clarify
+interaction_mode: choose-many
+title: "Select surgical constraints"
+question: "Which constraints apply to this procedure?"
+context: "The workflow needs these constraints before planning next steps."
+options:
+  - id: sterile-field
+    label: Maintain sterile field
+  - id: time-critical
+    label: Time-critical procedure
+  - id: assistant-needed
+    label: Requires assistant
+  - id: imaging
+    label: Imaging required
+min_select: 1
+max_select: 4
+blocking: true
+human_required: true
+status: open
+created_at: 2026-06-30T15:00:00Z

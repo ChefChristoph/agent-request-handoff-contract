@@ -1,0 +1,12 @@
+schema: arhc/response/0.1
+response_id: resp-surgical-001
+request_id: req-surgical-001
+task_id: task-surgical-001
+handoff_id: handoff-surgical-001
+human: christoph
+decision: choose
+selected_options:
+  - sterile-field
+  - imaging
+comment: "These are required before continuing."
+created_at: 2026-06-30T15:01:00Z

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/arhc/handoff.schema.json",
+  "title": "ARHC Handoff Packet",
+  "type": "object",
+  "required": ["schema", "handoff_id", "task_id", "title", "target_agent", "status", "created_at", "updated_at"],
+  "properties": {
+    "schema": { "const": "arhc/handoff/0.1" },
+    "handoff_id": { "type": "string" },
+    "task_id": { "type": "string" },
+    "title": { "type": "string" },
+    "target_agent": { "type": "string" },
+    "status": { "enum": ["draft", "approved", "running", "blocked", "failed", "complete", "stale"] },
+    "priority": { "type": "string" },
+    "risk_level": { "enum": ["low", "medium", "high"] },
+    "blocking": { "type": "boolean" },
+    "context_refs": { "type": "array", "items": { "type": "string" } },
+    "success_criteria": { "type": "array", "items": { "type": "string" } },
+    "constraints": { "type": "array", "items": { "type": "string" } },
+    "created_at": { "type": "string" },
+    "updated_at": { "type": "string" }
+  },
+  "additionalProperties": true
+}

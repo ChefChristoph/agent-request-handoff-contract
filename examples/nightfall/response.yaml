@@ -1,0 +1,10 @@
+schema: arhc/response/0.1
+response_id: resp-nightfall-live-run
+request_id: req-nightfall-live-run
+task_id: task-nightfall-001
+handoff_id: handoff-nightfall-001
+human: christoph
+decision: revise
+selected_option: revise
+comment: "Proceed only if the run stays read-only and inventory-safe."
+created_at: 2026-06-30T14:31:00Z

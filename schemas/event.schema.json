@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/arhc/event.schema.json",
+  "title": "ARHC Event",
+  "type": "object",
+  "required": ["schema", "event_id", "task_id", "type", "actor", "timestamp", "summary"],
+  "properties": {
+    "schema": { "const": "arhc/event/0.1" },
+    "event_id": { "type": "string" },
+    "task_id": { "type": "string" },
+    "handoff_id": { "type": "string" },
+    "request_id": { "type": "string" },
+    "response_id": { "type": "string" },
+    "pane_id": { "type": "string" },
+    "type": { "type": "string" },
+    "actor": { "type": "string" },
+    "timestamp": { "type": "string" },
+    "summary": { "type": "string" }
+  },
+  "additionalProperties": true
+}
